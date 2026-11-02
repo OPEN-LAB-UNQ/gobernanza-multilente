@@ -1,13 +1,13 @@
 {
   "tests": {
     "date": "01/11/2026",
-    "collected": 2642,
-    "passed": 2642,
+    "collected": 2645,
+    "passed": 2645,
     "failed": 0,
     "skipped": 0,
     "xfailed": 0
   },
-  "code_fingerprint": "643e161cbe3e5e0ebf81312104c373d8b4bb59e1fd85e3bb3d62b1076953e705",
+  "code_fingerprint": "50db2dbe87848fb29b7b40a94b29ab14d608dc28ff6dd958cc1e3f89e82ff218",
   "uso": {
     "informes": 151,
     "informes_con_devolucion": 148,

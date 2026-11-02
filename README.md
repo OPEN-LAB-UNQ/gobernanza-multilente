@@ -20,9 +20,9 @@
 ## Badges o escudos
 ---
 
-![versión](https://img.shields.io/badge/versión-0.10.65-blue)
+![versión](https://img.shields.io/badge/versión-0.10.66-blue)
 ![motor](https://img.shields.io/badge/motor-multilente--0.10.61-blue)
-![pruebas](https://img.shields.io/badge/pruebas-2484%20pasan%2C%201%20omitida-brightgreen)
+![pruebas](https://img.shields.io/badge/pruebas-2487%20pasan%2C%201%20omitida-brightgreen)
 ![licencia](https://img.shields.io/badge/licencia-MIT-green)
 ![python](https://img.shields.io/badge/python-3.11%2B-blue)
 
@@ -199,7 +199,7 @@ Para producción hay una unidad de ejemplo en [`systemd/gobernanza.service`](sys
 pensada para correr detrás de un proxy con HTTPS (por ejemplo, nginx).
 
 **Pruebas.** `venv/bin/pip install -r requirements-dev.txt` y luego `venv/bin/python -m pytest`
-(2484 pruebas de Python, más una que se omite porque necesita un PDF oficial que no se publica, y 122 de pantalla, con `node --test tests/*.cjs`; las regresiones con planillas oficiales reales no se publican). Antes de publicar un cambio, `venv/bin/python scripts/verificar_calidad.py` corre la
+(2487 pruebas de Python, más una que se omite porque necesita un PDF oficial que no se publica, y 122 de pantalla, con `node --test tests/*.cjs`; las regresiones con planillas oficiales reales no se publican). Antes de publicar un cambio, `venv/bin/python scripts/verificar_calidad.py` corre la
 suite completa y la regresión de Excel sobre una copia temporal, sin base ni credenciales de producción.
 
 ### Estructura

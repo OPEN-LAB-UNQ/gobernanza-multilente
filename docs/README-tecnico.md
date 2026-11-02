@@ -1,9 +1,12 @@
 > README técnico del proyecto, conservado tal cual. Sus rutas son relativas a la raíz del repositorio.
 
-# Gobernanza Multilente
+# Gobernanza Multilente e Incubadora
 
-Aplicación **v0.10.64**; documento principal **v9.3** (25/10/2026); motor
+Aplicación **v0.10.66**; documento principal **v9.4** (01/11/2026); motor
 **multilente-0.10.61**; API **0.4.3**; protocolos **B-1 v1.2** y **R-1 v1.1**.
+
+Tiene dos ejes: Multilente, una segunda lectura de informes antes de decidir, e
+Incubadora, un espacio para formular proyectos de IA responsable.
 
 Gobernanza Multilente lleva los principios de gobernanza a algo que se puede
 comprobar: una segunda lectura de informes con datos agregados antes de decidir.

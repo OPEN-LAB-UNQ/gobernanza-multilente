@@ -14,7 +14,7 @@ Gobernanza Multilente e Incubadora
 | Idioma | Python |
 | Tipo de herramienta | Aplicación web |
 | Licencia | The MIT License |
-| Versión | 0.10.65 |
+| Versión | 0.10.66 |
 | Responsable | OPEN LAB · Universidad Nacional de Quilmes |
 | Repositorio | https://github.com/OPEN-LAB-UNQ/gobernanza-multilente |
 

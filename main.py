@@ -45,7 +45,7 @@ async def lifespan(_app: FastAPI):
 
 
 app = FastAPI(
-    title="Gobernanza Multilente",
+    title="Gobernanza Multilente e Incubadora",
     description=(
         "Segunda lectura de información agregada asistida por IA: lentes "
         "analíticas, triangulación, trazabilidad y revisión humana. No es "
@@ -88,7 +88,7 @@ STATIC_DIR = Path(__file__).parent / "static"
 SITE_URL = "https://gobernanza.entornodepruebas.com.ar"
 PUBLIC_EVIDENCE = STATIC_DIR / "public-evidence.json"
 
-LANDING_NAV = """<a href=\"#criterio\">Criterio de uso</a><a href=\"#preguntas\">Preguntas frecuentes</a><a href=\"#ejemplos\">Ejemplos</a>
+LANDING_NAV = """<a href=\"#incubadora\">Incubadora</a><a href=\"#criterio\">Criterio de uso</a><a href=\"#preguntas\">Preguntas frecuentes</a><a href=\"#ejemplos\">Ejemplos</a>
         <a href=\"#prueba-institucional\">Ponerlo a prueba</a>
         <a href=\"/detalle\">Ficha técnica</a>"""
 DETAIL_NAV = """<a href=\"/presentacion\">← Presentación ejecutiva</a>
@@ -118,18 +118,18 @@ def _pagina_institucional(*, detalle: bool = False, charla: bool = False, privac
         )
         canonical = f"{SITE_URL}/multilente"
     elif privacidad:
-        titulo = "Privacidad, cookies y aviso legal · Gobernanza Multilente"
+        titulo = "Privacidad, cookies y aviso legal · Gobernanza Multilente e Incubadora"
         descripcion = (
-            "Qué datos personales trata Gobernanza Multilente, con qué base legal y por cuánto tiempo: cookies, "
+            "Qué datos personales trata Gobernanza Multilente e Incubadora, con qué base legal y por cuánto tiempo: cookies, "
             "proveedores, transferencias, derechos y aviso legal (Ley 25.326 y RGPD)."
         )
         canonical = f"{SITE_URL}/privacidad"
     else:
-        titulo = "Gobernanza Multilente · Una segunda lectura antes de decidir"
+        titulo = "Gobernanza Multilente e Incubadora · Revisión de informes y proyectos de IA responsable"
         descripcion = (
-            "Gobernanza Multilente lleva los principios de gobernanza a algo que se puede comprobar: "
-            "una segunda lectura de informes con datos agregados antes de decidir. "
-            "Registra evidencia y límites; la decisión sigue siendo humana."
+            "Gobernanza Multilente e Incubadora lleva los principios de gobernanza a algo que se puede comprobar: "
+            "una segunda lectura de informes con datos agregados antes de decidir y un espacio para formular "
+            "proyectos de IA responsable. No da veredictos: hace preguntas, y la decisión sigue siendo humana."
         )
         canonical = f"{SITE_URL}/presentacion"
     html = (STATIC_DIR / "presentacion.html").read_text(encoding="utf-8")

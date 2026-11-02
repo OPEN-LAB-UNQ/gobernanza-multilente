@@ -1316,6 +1316,8 @@
     .medido-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 26px 0 22px; }
     #medido .usage-note + .usage-note { margin-top: 8px; }
     #medido .usage-note a { color: var(--blue); }
+    #incubadora .usage-note { margin-top: 14px; }
+    #incubadora .usage-note a { color: var(--blue); }
     #probalo .hero-actions { margin-top: 8px; }
     #probalo .button { border-color: var(--blue); color: var(--blue); background: #fff; }
     #probalo .button.primary { color: #fff; background: var(--blue); }
@@ -1339,9 +1341,9 @@
   <script src="/presentacion-theme.js?v=20260919-ux"></script>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="/presentacion" aria-label="Gobernanza Multilente, ir al inicio">
+      <a class="brand" href="/presentacion" aria-label="Gobernanza Multilente e Incubadora, ir al inicio">
         <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span>Gobernanza Multilente</span>
+        <span>Gobernanza Multilente e Incubadora</span>
       </a>
       <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-principal">
         <span></span><span></span><span></span>
@@ -1380,6 +1382,26 @@
           <button type="button" class="video-play" data-yt="iWddq1wAOrY" data-titulo="Gobernanza Multilente: una segunda lectura antes de decidir (video, 5:25)"><span class="video-icono" aria-hidden="true"></span><span class="video-texto"><strong>Reproducir el video (5:25)</strong>Se carga desde YouTube recién cuando lo reproducís; YouTube puede usar cookies.</span></button>
         </div>
         <p class="video-nota">El video está en YouTube y no se carga hasta que lo reproducís (<a href="/privacidad#cookies">privacidad y cookies</a>). <a href="https://www.youtube.com/watch?v=iWddq1wAOrY" target="_blank" rel="noopener noreferrer">Verlo en YouTube <span aria-hidden="true">→</span></a></p>
+      </div>
+    </section>
+
+    <section class="approach landing-only" id="ejes">
+      <div class="wrap">
+        <div class="section-kicker">Dos ejes</div>
+        <h2>Revisar informes antes de decidir y formular proyectos de IA responsable.</h2>
+        <p class="landing-lead">Gobernanza Multilente e Incubadora es una aplicación de OPEN LAB (Universidad Nacional de Quilmes) con dos ejes que comparten un mismo criterio: no da veredictos, hace preguntas, y la decisión queda en manos de una persona.</p>
+        <div class="criterio-grid">
+          <article>
+            <h3>Multilente: una segunda lectura de informes</h3>
+            <p>Revisa informes con datos agregados antes de decidir con ellos: hace las cuentas, marca lo raro en su celda y lo convierte en preguntas para el área que armó el informe.</p>
+            <p class="landing-enlaces" style="margin-top: 12px"><a href="#como-funciona">Cómo funciona Multilente →</a></p>
+          </article>
+          <article>
+            <h3>Incubadora: proyectos de IA responsable</h3>
+            <p>Acompaña a cada participante a formular un proyecto de IA para un problema de su área, con una tutora que pregunta en lugar de dar respuestas cerradas y un docente que revisa.</p>
+            <p class="landing-enlaces" style="margin-top: 12px"><a href="#incubadora">Cómo funciona la Incubadora →</a></p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -1458,6 +1480,22 @@
           <a class="button" href="/">Ingresar</a>
         </div>
         <p class="landing-enlaces"><a href="/detalle">Ficha técnica: metodología, pruebas y límites →</a> · <a href="https://doi.org/10.5281/zenodo.22063241" target="_blank" rel="noopener noreferrer">Documentación en Zenodo →</a></p>
+      </div>
+    </section>
+
+    <section class="approach sintesis landing-only" id="incubadora">
+      <div class="wrap">
+        <div class="section-kicker">Incubadora</div>
+        <h2>Del problema del área a un proyecto de IA que se pueda defender.</h2>
+        <p class="landing-lead">Muchas iniciativas de IA en el sector público empiezan por la herramienta y no por el problema. En la Incubadora, cada participante formula su propio proyecto respondiendo primero a quién sirve, qué datos usa, qué riesgos trae y quién lo supervisa.</p>
+        <div class="criterio-grid">
+          <article><h3>Una tutora que pregunta</h3><p>Una IA tutora conversa a partir de diez criterios: problema, usuarios, evidencia, datos, flujo actual, rol de la IA, supervisión, riesgos, indicador y próximo paso. Pregunta lo que falta en lugar de dar respuestas cerradas.</p></article>
+          <article><h3>Citas, no impresiones</h3><p>La tutora recuerda sólo lo que aportó la persona. La revisión de los diez criterios cita textualmente sus aportes, y un segundo modelo verifica cada cita antes de mostrarla. Cada criterio lo cierra o lo pospone el participante: una coincidencia de palabras no lo da por resuelto.</p></article>
+          <article><h3>Un docente que revisa</h3><p>Desde su proyecto, el participante puede escribirle al docente, y el docente puede intervenir en cada proyecto. La devolución final la escribe una persona del equipo docente: la IA nunca emite un sello ni aprueba un proyecto.</p></article>
+        </div>
+        <p class="landing-cierre">La IA acompaña la formulación; el proyecto y la decisión son de la persona.</p>
+        <p class="usage-note">Cada grupo de cursada tiene su galería de trabajos, sin conversaciones ni devoluciones privadas, y su propia votación. La Incubadora trabaja con el texto que se escribe o se pega, no recibe archivos, y no hace falta usar datos reales: un caso inventado o sin datos personales alcanza. La tutoría usa OpenAI y recibe lo que se escribe en el proyecto (<a href="/privacidad#proveedores">privacidad</a>).</p>
+        <p class="landing-enlaces"><a href="/">Ingresar a la Incubadora →</a> · <a href="#uso">Uso registrado →</a></p>
       </div>
     </section>
 
@@ -1747,7 +1785,7 @@
     <section class="pilot-public landing-only" id="prueba-institucional">
       <div class="wrap">
         <div class="section-kicker">Validación pendiente</div>
-        <h2>¿Tiene informes cerrados con los que podamos ponerlo a prueba?</h2>
+        <h2>¿Tenés informes cerrados con los que podamos ponerlo a prueba?</h2>
         <p>Se propone evaluar utilidad, errores y omisiones con casos cuyo resultado se conoce, sin intervenir sobre decisiones reales. Que no aporte valor suficiente también es un resultado válido.</p>
         <p>Alcance acordado con la institución, criterios definidos antes de comenzar y sin integración inicial con sistemas internos. <a href="/detalle#prueba-detalle">Ver condiciones de la evaluación</a>.</p>
         <p class="pilot-question" id="faq-mas-preguntas">Escribí a <strong>Maximiliano Pérez</strong>: <span style="overflow-wrap: anywhere">maximilianoperez1981@gmail.com</span>.</p>
@@ -1757,7 +1795,7 @@
 
   <footer>
     <div class="wrap footer-row">
-      <div><strong>Gobernanza Multilente</strong> · Concreta. Honesta. Humana.<br>Proyecto de OPEN LAB (Universidad Nacional de Quilmes) en etapa piloto · Responsable: Maximiliano Pérez.</div>
+      <div><strong>Gobernanza Multilente e Incubadora</strong> · Concreta. Honesta. Humana.<br>Proyecto de OPEN LAB (Universidad Nacional de Quilmes) en etapa piloto · Responsable: Maximiliano Pérez.</div>
       <div>Código abierto bajo licencia MIT.<br>Metodología y documentación bajo licencia CC BY 4.0.<br><a href="/privacidad">Privacidad, cookies y aviso legal</a></div>
     </div>
   </footer>

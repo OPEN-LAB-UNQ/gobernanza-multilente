@@ -1,3 +1,11 @@
+## 0.10.66 · 01/11/2026
+
+Presentación con los dos ejes y un solo nombre. Motor sin cambios (multilente-0.10.61).
+
+- **Presentación.** Sección «Dos ejes» después del encabezado y sección «Incubadora»: la tutora y sus diez criterios, las citas verificadas, el docente que revisa, la galería y la votación por grupo, y qué recibe la tutoría. «Incubadora» encabeza el menú. La pregunta de la prueba institucional pasa al vos, como el resto de la página.
+- **Nombre.** «Gobernanza Multilente e Incubadora» en el título y el encabezado de la presentación, en el acceso, en la aplicación, en la privacidad y en la API, igual que en el repositorio público y la postulación al BID. «Gobernanza Multilente» sigue nombrando la revisión de informes: ficha técnica, charla, reportes y correos de análisis.
+- Las pruebas que fijaban los títulos anteriores se actualizaron, y una nueva exige la sección Incubadora, su lugar en el menú y el nombre en cada superficie.
+
 ## 0.10.65 · 01/11/2026
 
 Documento metodológico v9.4 y presentación sin el nombre del ministerio. Motor sin cambios (multilente-0.10.61).

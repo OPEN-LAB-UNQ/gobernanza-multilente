@@ -27,7 +27,7 @@ def test_presentacion_es_publica_institucional_y_explica_los_limites():
     assert respuesta.status_code == 200
     html = respuesta.text
     assert '<html lang="es">' in html
-    assert "<title>Gobernanza Multilente · Una segunda lectura antes de decidir</title>" in html
+    assert "<title>Gobernanza Multilente e Incubadora · Revisión de informes y proyectos de IA responsable</title>" in html
     assert 'rel="canonical" href="https://gobernanza.entornodepruebas.com.ar/presentacion"' in html
     assert 'property="og:description"' in html
     assert "__PAGE_" not in html
@@ -245,7 +245,9 @@ def test_preguntas_son_la_entrada_y_lentes_pertenecen_a_como_funciona():
     sections = re.findall(r'<section[^>]+id="([^"]+)"', main)
     # 0.10.42 (orden aprobado por Maxi): portada, problema e idea, cómo funciona, dos revisiones, medido, probalo.
     # 0.10.41.7 (pedido de Maxi): el video de presentación va después de la portada.
-    assert sections == ["inicio", "video", "sintesis", "como-funciona", "dos-revisiones", "medido", "probalo", "uso", "principios",
+    # 0.10.66: los dos ejes, después del video; la Incubadora, antes del uso registrado, que la cuenta.
+    assert sections == ["inicio", "video", "ejes", "sintesis", "como-funciona", "dos-revisiones", "medido", "probalo",
+                        "incubadora", "uso", "principios",
                         "criterio", "preguntas", "ejemplos", "trayectoria", "prueba-institucional"]
     # Cada sección propia lleva su etiqueta chica y un H2; no hay párrafos sueltos en negrita grande.
     for seccion in ("video", "sintesis", "como-funciona", "dos-revisiones", "medido", "probalo"):

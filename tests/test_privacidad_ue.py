@@ -31,7 +31,7 @@ def _pagina(ruta):
 
 def test_privacidad_es_publica_y_completa():
     html = _pagina("/privacidad")
-    assert "<title>Privacidad, cookies y aviso legal · Gobernanza Multilente</title>" in html
+    assert "<title>Privacidad, cookies y aviso legal · Gobernanza Multilente e Incubadora</title>" in html
     assert 'rel="canonical" href="https://gobernanza.entornodepruebas.com.ar/privacidad"' in html
     assert "__PAGE_" not in html and "__APP_VERSION__" not in html
     for texto in ("Ley 25.326", "Reglamento General de Protección de Datos", "Maximiliano Pérez",

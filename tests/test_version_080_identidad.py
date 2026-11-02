@@ -21,18 +21,18 @@ FRASE = "Una segunda lectura antes de decidir"
 
 
 def test_versiones_del_corte_082_conservan_documento_y_contrato():
-    assert APP_VERSION == "0.10.65"  # nuevo corte: documento v9.4 en la ficha y presentación sin el ministerio (motor sin cambios)
+    assert APP_VERSION == "0.10.66"  # nuevo corte: presentación con los dos ejes y un solo nombre (motor sin cambios)
     assert DOCUMENT_VERSION == "9.4"  # numeración de la serie en Zenodo, independiente de la aplicación
     assert ANALYSIS_VERSION == "multilente-0.10.61" and API_VERSION == "0.4.3"
 
 
 def test_acceso_y_aplicacion_se_presentan_como_producto_no_como_curso():
     acceso = login_html()
-    assert "<h1>Gobernanza Multilente</h1>" in acceso and FRASE in acceso
+    assert "<h1>Gobernanza Multilente e Incubadora</h1>" in acceso and FRASE in acceso
     assert "algo que se puede comprobar" in acceso
     assert "método del curso" not in acceso and "Curso de IA aplicada" not in acceso
     app = (STATIC / "index.html").read_text(encoding="utf-8")
-    assert "<h1>Gobernanza Multilente</h1>" in app and FRASE in app
+    assert "<h1>Gobernanza Multilente e Incubadora</h1>" in app and FRASE in app
     assert "De los principios de gobernanza a algo que se puede comprobar." in app and "paraguas del curso" not in app
 
 

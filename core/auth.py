@@ -193,7 +193,7 @@ def login_html(error: str = "") -> str:
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Gobernanza Multilente · acceso</title>
+  <title>Gobernanza Multilente e Incubadora · acceso</title>
   <style>
     @font-face {{ font-family: "Gobernanza Inter"; src: url("/fonts/inter-variable-v4.woff2") format("woff2"); font-style: normal; font-weight: 100 900; font-display: swap; }}
     :root {{ color-scheme: light; font-family: "Gobernanza Inter", Inter, Arial, sans-serif; }}
@@ -365,7 +365,7 @@ def login_html(error: str = "") -> str:
         </svg>
       </div>
       <div>
-        <h1>Gobernanza Multilente</h1>
+        <h1>Gobernanza Multilente e Incubadora</h1>
         <p>Una segunda lectura antes de decidir</p>
       </div>
     </div>
@@ -379,7 +379,7 @@ def login_html(error: str = "") -> str:
       <button type="submit">Entrar</button>
     </form>
     <div class="access-note"><strong>¿Venís de la cursada?</strong><br>Adentro vas a encontrar Multilente, la Incubadora, Conexiones y el seguimiento de proyectos.</div>
-    <a class="learn-link" href="/presentacion">Conocer Gobernanza Multilente</a>
+    <a class="learn-link" href="/presentacion">Conocer Gobernanza Multilente e Incubadora</a>
     <p class="privacidad-link"><a href="/privacidad">Privacidad, cookies y aviso legal</a></p>
     <a class="learn-link" href="/probar.html">Probar informes predefinidos sin clave</a>
   </main>
