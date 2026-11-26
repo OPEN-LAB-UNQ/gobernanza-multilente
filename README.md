@@ -1,8 +1,7 @@
-*Esta herramienta digital forma parte del catálogo de herramientas del **Banco Interamericano de Desarrollo**. Puedes conocer más sobre la iniciativa del BID en [https://knowledge.iadb.org/es/codigo-para-el-desarrollo](https://knowledge.iadb.org/es/codigo-para-el-desarrollo).*
-
 > **Aviso (15/11/2026): este proyecto pasó a llamarse Gov4Action.** Se sigue desarrollando en
-> [github.com/OPEN-LAB-UNQ/gov4action](https://github.com/OPEN-LAB-UNQ/gov4action) (versión 0.10.88; sitio:
+> [github.com/OPEN-LAB-UNQ/gov4action](https://github.com/OPEN-LAB-UNQ/gov4action) (sitio:
 > [gov4action.com](https://gov4action.com)), que suma Conexiones y Monitoreo a Multilente y la Incubadora.
+> Quien vaya a instalarlo tiene que usar ese repositorio.
 > Este repositorio queda como antecedente de la versión 0.10.66 y no recibe más cambios.
 
 <h1 align="center">Gobernanza Multilente e Incubadora</h1>
