@@ -86,7 +86,7 @@ def test_presentacion_es_publica_institucional_y_explica_los_limites():
     assert "10–20 informes cerrados" not in html
     assert "4–6 semanas" not in html
     assert "sin integración inicial con sistemas internos" in html
-    assert 'Escribí a <strong>Maximiliano Pérez</strong>:' in html
+    assert 'Escribí a <strong>[Responsable de la instalación]</strong>:' in html
     assert 'href="mailto:' not in html
     assert 'href="/detalle"' in html
     assert "Gobernanza Multilente, en pocas preguntas" in html
@@ -111,7 +111,7 @@ def test_presentacion_es_publica_institucional_y_explica_los_limites():
     assert 'class="faq-contact"' not in html
     # Las preguntas no deben quedar tapadas por el encabezado fijo al navegar desde el índice.
     assert '.faq-list > details, .faq-list summary[id] { scroll-margin-top: 104px; }' in html
-    assert html.count("maximilianoperez1981@gmail.com") == 1
+    assert html.count("[correo de contacto]") == 1
     assert html.index('id="faq-mas-preguntas"') > html.index('id="prueba-institucional"')
     assert 'href="#faq-mas-preguntas"' not in html
     assert '<div hidden aria-hidden="true">' not in html

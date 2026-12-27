@@ -34,8 +34,8 @@ def test_privacidad_es_publica_y_completa():
     assert "<title>Privacidad, cookies y aviso legal · Gobernanza Multilente e Incubadora</title>" in html
     assert 'rel="canonical" href="https://gobernanza.entornodepruebas.com.ar/privacidad"' in html
     assert "__PAGE_" not in html and "__APP_VERSION__" not in html
-    for texto in ("Ley 25.326", "Reglamento General de Protección de Datos", "Maximiliano Pérez",
-                  "maximilianoperez1981@gmail.com", "art. 6.1.f", "art. 6.1.b", "10 días", "14 días", "24 meses",
+    for texto in ("Ley 25.326", "Reglamento General de Protección de Datos", "[Responsable de la instalación]",
+                  "[correo de contacto]", "art. 6.1.f", "art. 6.1.b", "10 días", "14 días", "24 meses",
                   "Decisión 2003/490/CE", "12 horas", "OpenAI", "Gemini", "DeepSeek", "no envía nada",
                   "el archivo original no se guarda", "autoridad de protección de datos",
                   "Agencia Española de Protección de Datos", "Aviso legal", "Última actualización"):
