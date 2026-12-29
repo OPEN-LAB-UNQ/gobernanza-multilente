@@ -275,3 +275,7 @@ errores. Que no aparezcan señales no significa que el informe esté bien.
 
 El código se publica bajo la [licencia MIT](LICENSE). La metodología y la documentación están
 disponibles bajo licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).
+
+## Alcance territorial
+
+Este proyecto no se ofrece como servicio ni se comercializa en la Unión Europea ni en Estados Unidos. Quien instale o use una copia es responsable de cumplir las leyes del lugar donde lo haga.
